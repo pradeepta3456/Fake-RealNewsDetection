@@ -5,9 +5,8 @@ Defines and returns the AI classifiers used in this project.
 
 Algorithms implemented:
   1. Logistic Regression       – Baseline linear classifier
-  2. Passive Aggressive Classifier – Fast online learning, good for text
-  3. Multinomial Naive Bayes   – Probabilistic text classifier
-  4. Random Forest             – Ensemble tree-based approach
+  2. Multinomial Naive Bayes   – Probabilistic text classifier
+  3. Random Forest             – Ensemble tree-based approach
 """
 
 import os
@@ -28,11 +27,6 @@ MODELS = {
         multi_class="auto",
         random_state=42,
         n_jobs=-1,
-    ),
-    "passive_aggressive": PassiveAggressiveClassifier(
-        max_iter=50,
-        C=0.5,
-        random_state=42,
     ),
     "naive_bayes": MultinomialNB(
         alpha=0.1,

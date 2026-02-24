@@ -15,7 +15,7 @@ def main():
         parser.add_argument("command")
         parser.add_argument("--data_dir", default="data")
         parser.add_argument("--model", default="all",
-            choices=["all", "logistic_regression", "passive_aggressive",
+            choices=["all", "logistic_regression",
                      "naive_bayes", "random_forest"])
         parser.add_argument("--plot", action="store_true")
         args = parser.parse_args()
@@ -27,7 +27,7 @@ def main():
         parser = argparse.ArgumentParser()
         parser.add_argument("command")
         parser.add_argument("--model", default="logistic_regression",
-            choices=["logistic_regression", "passive_aggressive",
+            choices=["logistic_regression", 
                      "naive_bayes", "random_forest"])
         parser.add_argument("--text", default=None)
         args = parser.parse_args()
